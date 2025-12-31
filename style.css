@@ -1,0 +1,257 @@
+
+@import url(https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap);
+
+* {
+    font-family: 'Montserrat';
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: auto;
+}
+
+body {
+    margin: 0 auto;
+}
+
+/* tête de page */
+header.header {
+    display: flex;
+    align-items: center;
+}
+
+header.header img {
+    width: 150px;
+}
+
+section.top-page {
+    background: url(https://i.pinimg.com/564x/23/f2/88/23f288b65e582d989b437f986209d092.jpg);
+    background-size: cover;
+    height: 80vh;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* page de bienvenue (landing page) */
+.big-title {
+    color: white;
+    font-size: 90px;
+    font-family: 'Abril Fatface', cursive;
+    font-weight: 100;
+    width: 60%;
+    text-align: center;
+}
+
+.scroll-down {
+    color: rgb(177, 122, 122);
+    text-decoration: none;
+    margin-top: 20px;
+    transition: transform 0.3s ease;
+}
+
+.scroll-down:hover {
+    transform: translateY(5px);
+}
+
+/* menu de navigation */
+nav.nav {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    width: 400px;
+    margin-left: 40px;
+}
+
+nav.nav li a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav.nav li a:hover {
+    color: #d68da6;
+}
+
+/* services */
+.services {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 50px;
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    /* plus de transition ici */
+}
+
+.delivery-icon {
+    font-size: 60px;
+    color: #d68da6;
+}
+
+.service-details {
+    font-weight: 600;
+    width: 200px;
+    text-align: center;
+}
+
+/* best sells */
+.section-title {
+    font-size: 50px;
+    font-family: 'Abril Fatface', cursive;
+    font-weight: 100;
+    position: relative;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title::before {
+    content: "";
+    position: absolute;
+    background-color: #d68da6;
+    width: 50px;
+    height: 7px;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.bests-items {
+    margin: 100px;
+}
+
+.best-plants {
+    min-height: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.plant-box {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plant-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.no-grid {
+    min-width: 350px;
+    height: 500px;
+    flex: 1;
+}
+
+.plant1 {
+    background-image: url(https://i.ibb.co/K7z8FhL/dessert-1.jpg);
+}
+
+.plant2 {
+    background-image: url(https://i.pinimg.com/564x/65/50/0b/65500be7d3674f1509535907ee458a3a.jpg);
+}
+
+.plant3 {
+    background-image: url(https://i.pinimg.com/564x/21/4a/f0/214af041ac5ef88110227b987adc34f2.jpg);
+}
+
+.plant4 {
+    background-image: url(https://i.pinimg.com/736x/38/cf/fc/38cffce8f67befb28f4c34d16aced4be.jpg);
+}
+
+.plant-details {
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    background-color: #ffffffdf;
+    padding: 10px 20px;
+}
+
+.plant-name {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 5px 0;
+}
+
+.plant-price {
+    color: #d68da6;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+/* nos plantes */
+.all-plants {
+    margin: 100px;
+}
+
+.plant-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 400px);
+    gap: 20px;
+}
+
+.plant-grid1 {
+    background-image: url(https://i.pinimg.com/564x/ab/bf/41/abbf4186966bd07dfb3fae6e9ad2ecc3.jpg);
+    grid-column: 1/3;
+    grid-row: 1/3;
+}
+
+.plant-grid2 {
+    background-image: url(https://i.pinimg.com/564x/b9/2c/1a/b92c1ae4cd70642ff28729fba5e8241e.jpg);
+    grid-column: 3/5;
+}
+
+.plant-grid3 {
+    background-image: url(https://i.pinimg.com/564x/7c/0d/11/7c0d112d0491070c06b4a7f985d7e12a.jpg);
+    grid-column: 3/5;
+}
+
+.plant-grid4 {
+    background-image: url(https://i.pinimg.com/736x/ac/b4/b1/acb4b1019c0cf328304ca83bfa1d2400.jpg);
+    grid-column: 1;
+    grid-row: 3/5;
+}
+
+.plant-grid5 {
+    background-image: url(https://i.pinimg.com/736x/0c/35/b4/0c35b4fbafd1972b135a7cd095814a97.jpg);
+    grid-column: 2/4;
+    grid-row: 3/5;
+}
+
+.plant-grid6 {
+    background-image: url(https://i.pinimg.com/564x/39/4e/f0/394ef0526e49121e383a4a9086cf46b1.jpg);
+    grid-column: 4;
+    grid-row: 3/5;
+}
+
+/* pied de page */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 100px;
+    font-weight: 600;
+}
+
+footer a.cgv {
+    text-decoration: none;
+    color: black;
+    transition: color 0.3s ease;
+}
+
+footer a.cgv:hover {
+    color: #d68da6;
+}
